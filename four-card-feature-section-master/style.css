@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root{
+--Red: hsl(0, 78%, 62%);
+--Cyan: hsl(180, 62%, 55%);
+--Orange: hsl(34, 97%, 64%);
+--Blue: hsl(212, 86%, 64%);
+--Grey-500: hsl(234, 12%, 34%);
+--Grey-400: hsl(212, 6%, 44%);
+--White: hsl(0, 0%, 100%);
+}
+
+body{
+    font-family: "Poppins", sans-serif; 
+    background-color: var(--White);
+    
+}
+.kapsayici{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.baslik{
+
+font-size: 2rem;
+width: 550px;
+text-align: center;
+
+}
+body .bslk-1{
+    color: var(--Grey-400);
+    font-weight: 200;
+    margin: 0;
+   /* letter-spacing:1px; */
+
+}
+body .bslk-2{
+    color: var(--Grey-500);
+    font-weight: bold;
+    margin: 0;
+}
+body p{
+    color: var(--Grey-400);
+    font-size: 1rem;
+}
+
+section{
+    padding-right: 2rem;
+    padding-left: 2rem;
+    box-shadow: -1px -1px 20px 1px rgba(0,0,0,0.49);
+   
+}
+section .img{
+  display: flex;
+  justify-content: flex-end;
+  padding: 2rem;
+}
+
+.grid-container{
+  display: grid;
+  grid-template-areas: 
+  ". team-builder ."
+  "supervisor team-builder calculator"
+  "supervisor karma calculator"
+  ". karma .";
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+.grid-container section{
+  border-radius: 3%;
+}
+
+.supervisor{
+  border-top: 4px solid var(--Cyan);
+  grid-area: supervisor ;
+} 
+.team-builder{
+  border-top: 4px solid var(--Red);
+  grid-area:team-builder ;
+} 
+.calculator{
+  border-top: 4px solid var(--Blue);
+  grid-area: calculator ;
+} 
+.karma{
+  border-top: 4px solid var(--Orange);
+  grid-area: karma;
+}
+
+@media (max-width: 375px) {
+   
+  .grid-container {
+    display: grid;
+    grid-template-areas: 
+  "supervisor"
+  "team-builder"
+  "karma"
+  "calculator";
+  }
+  
+}
+@media (max-width: 475px) {
+  body{
+    margin: 5px;
+  }
+   .baslik{
+    font-size: 1.5rem;
+   }
+   .baslik p {
+    font-size: 1.2rem;
+   }
+  .grid-container {
+    display: grid;
+    grid-template-areas: 
+  "supervisor"
+  "team-builder"
+  "karma"
+  "calculator";
+  }
+  
+}
